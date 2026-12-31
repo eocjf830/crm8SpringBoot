@@ -9,5 +9,7 @@
 </head>
 <body>
 	<h1>스트링 부트로 시작하는 웹</h1>
+	<h1>서버로부터 전달된 데이터: ${formatted}</h1>
+	<h1>서버로부터 전달된 데이터: ${strDate}</h1>
 </body>
 </html>
